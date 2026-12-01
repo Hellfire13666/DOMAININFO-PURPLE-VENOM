@@ -2,7 +2,7 @@
 
 ![Official DOMAININFO Purple Venom banner](ChatGPT%20Image%20Dec%201%2C%202026%2C%2002_25_59%20AM.png)
 
-**GLITCHBYTE PHANTOM LABS · PRIVACY PRISM · GUEST HEXCODEX · v1.2 guest edition**
+**GLITCHBYTE PHANTOM LABS · PRIVACY PRISM · GUEST HEXCODEX · v1.3 guest edition**
 
 [Phantom Labs HQ](https://github.com/Hellfire13666/glitchbyte-phantom-labs) · [Permanent archive](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/tree/main/ETERNAL-ARCHIVE-2026-11-30/snapshots/DOMAININFO)
 
@@ -16,13 +16,14 @@
 
 💜 Public registration · Local HTML reader · Violet reports
 
-## 💜 v1.2 // Violet Viewer cockpit
+## 💜 v1.3 // Three-module cockpit
 
-The approved Module 02 visual baseline uses the original 110-column purple-and-lime frame. Direct searches display the result frame without a duplicate banner; `domaininfo --banner` retains the standalone guest banner. The private original cockpit and Module 01 are not redistributed. The owner approved the local visual upgrade; this published synchronization has not yet been independently runtime-tested.
+The approved Module 02 visual baseline uses the original 110-column purple-and-lime frame. Direct searches display the result frame without a duplicate banner; `domaininfo --banner` retains the standalone guest banner. The original personal cockpit remains unchanged. Guest Module 01 provides public registration and privacy education; it is not a copy of the original full administration engine. The owner approved the local visual upgrade; this published synchronization has not yet been independently runtime-tested.
 
 ### Guest terminal menu
 
 ```text
+01 // PRIVACY PRISM
 02 // DOMAIN PRISM
 03 // VIOLET VIEWER
 00 // EXIT
@@ -34,7 +35,7 @@ Run `domaininfo` and select 03 to generate an HTML report. Enter a domain and op
 domaininfo example.com --module 03
 ```
 
-Guest Module 01 is not included. Existing private launchers are preserved. Public v1.2 runtime verification is pending.
+Guest Module 01 is available for registration and privacy education. Existing launchers are preserved. Public v1.3 runtime verification is pending.
 
 ## 📦 EASY FOUR
 
@@ -82,9 +83,17 @@ If needed, run `export PATH="$HOME/.local/bin:$PATH"` in a new terminal. Keep th
 
 Enter a domain without https:// to read public RDAP registration dates and status. Use --html-file for a local HTML document and --report for an optional purple report. Local source is displayed as text, not executed; the domain lookup does not verify the source document's origin. Reports never overwrite an existing file. Registration requires internet; HTML input is limited to 2 MiB.
 
+## 🟣 PRIVACY PRISM
+
+```bash
+domaininfo example.com --module 01
+```
+
+Public registration with privacy education and optional local source viewing. No site probing or settings changes.
+
 ## 🔮 PURPLE VENOM // VIEWER
 
-Choose a local HTML file you already have permission to read. The terminal displays numbered source, title and description. To open the violet browser report, first generate it, then open it yourself.
+The report embeds the approved orchid image when `violet-orchid.webp` is present beside the Python script. The asset is optional; reports work without it. Choose a local HTML file you already have permission to read. The terminal displays numbered source, title and description. To open the violet browser report, first generate it, then open it yourself.
 
 ```bash
 domaininfo example.com --html-file "$HOME/glitchbyte-guest-domaininfo/sample.html" --report purple-venom-viewer.html
@@ -282,7 +291,7 @@ After recipe 11, manually open your report if Firefox is installed.
 
 ## 🔐 PRIVACY AND VERIFICATION
 
-Guest edition contains Module 02 only. Module 01 is retained in the original private build. User confirmed original Module 02 registration and local source viewer on Linux. This separate GitHub guest packaging still needs runtime verification. No automatic browser launch, no automatic report saving, no private source files or credentials included. Review local HTML before sharing reports.
+Guest edition includes Modules 01, 02 and 03. Module 01 is a guest privacy-education implementation. User confirmed original Module 02 registration and local source viewer on Linux. This separate GitHub guest packaging still needs runtime verification. Browser opening requires consent; Module 03 explicitly generates a report, no private source files or credentials included. Review local HTML before sharing reports.
 
 [Guest HEXCODEX](https://github.com/Hellfire13666/glitchbyte-phantom-labs/blob/main/docs/ETERNAL_GUEST_HEXCODEX.md) · [Tool Vault](https://github.com/Hellfire13666/glitchbyte-phantom-labs/blob/main/docs/TOOL_VAULT.md)
 
