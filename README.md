@@ -263,3 +263,4 @@ After recipe 11, manually open your report if Firefox is installed.
 Guest edition contains Module 02 only. Module 01 is retained in the original private build. User confirmed original Module 02 registration and local source viewer on Linux. This separate GitHub guest packaging still needs runtime verification. No automatic browser launch, no automatic report saving, no private source files or credentials included. Review local HTML before sharing reports.
 
 [Guest HEXCODEX](https://github.com/Hellfire13666/glitchbyte-phantom-labs/blob/main/docs/ETERNAL_GUEST_HEXCODEX.md) · [Tool Vault](https://github.com/Hellfire13666/glitchbyte-phantom-labs/blob/main/docs/TOOL_VAULT.md)
+

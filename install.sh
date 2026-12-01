@@ -14,3 +14,4 @@ except FileExistsError:
 dest.chmod(0o755)
 print('PURPLE VENOM // Guest launcher installed')
 END
+
