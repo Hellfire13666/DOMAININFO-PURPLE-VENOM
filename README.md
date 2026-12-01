@@ -1,5 +1,7 @@
 # 🟣 DOMAININFO // PURPLE VENOM
 
+![Official DOMAININFO Purple Venom banner](ChatGPT%20Image%20Dec%201%2C%202026%2C%2002_25_59%20AM.png)
+
 **GLITCHBYTE PHANTOM LABS · PRIVACY PRISM · GUEST HEXCODEX · v1.0 guest edition**
 
 [Phantom Labs HQ](https://github.com/Hellfire13666/glitchbyte-phantom-labs) · [Permanent archive](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/tree/main/ETERNAL-ARCHIVE-2026-11-30/snapshots/DOMAININFO)
