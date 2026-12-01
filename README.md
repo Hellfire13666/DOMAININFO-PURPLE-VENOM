@@ -2,7 +2,7 @@
 
 ![Official DOMAININFO Purple Venom banner](ChatGPT%20Image%20Dec%201%2C%202026%2C%2002_25_59%20AM.png)
 
-**GLITCHBYTE PHANTOM LABS · PRIVACY PRISM · GUEST HEXCODEX · v1.0 guest edition**
+**GLITCHBYTE PHANTOM LABS · PRIVACY PRISM · GUEST HEXCODEX · v1.1 guest edition**
 
 [Phantom Labs HQ](https://github.com/Hellfire13666/glitchbyte-phantom-labs) · [Permanent archive](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/tree/main/ETERNAL-ARCHIVE-2026-11-30/snapshots/DOMAININFO)
 
@@ -15,6 +15,10 @@
 ```
 
 💜 Public registration · Local HTML reader · Violet reports
+
+## 💜 v1.1 // Signature visual build
+
+The approved Module 02 visual baseline uses the original 110-column purple-and-lime frame. Direct searches display the result frame without a duplicate banner; `domaininfo --banner` retains the standalone guest banner. The private original cockpit and Module 01 are not redistributed. The owner approved the local visual upgrade; this published synchronization has not yet been independently runtime-tested.
 
 ## 📦 EASY FOUR
 
