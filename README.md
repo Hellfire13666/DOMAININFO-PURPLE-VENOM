@@ -18,11 +18,28 @@
 
 Linux / Ubuntu WSL. Requires Git and Python 3. No ZIP or external Python packages. Fresh guest checkout only.
 
+**1. Download source**
+
 ```bash
-git clone --branch main --depth 1 https://github.com/Hellfire13666/DOMAININFO-PURPLE-VENOM.git "$HOME/glitchbyte-guest-domaininfo" &&
-cd "$HOME/glitchbyte-guest-domaininfo" &&
-sh install.sh &&
-PATH="$HOME/.local/bin:$PATH" domaininfo example.com
+git clone --branch main --depth 1 https://github.com/Hellfire13666/DOMAININFO-PURPLE-VENOM.git "$HOME/glitchbyte-guest-domaininfo"
+```
+
+**2. Enter the folder**
+
+```bash
+cd "$HOME/glitchbyte-guest-domaininfo"
+```
+
+**3. Install guest launcher**
+
+```bash
+sh install.sh
+```
+
+**4. Start the tool**
+
+```bash
+export PATH="$HOME/.local/bin:$PATH"; domaininfo example.com
 ```
 
 ## 📋 ONE PASTE
@@ -42,6 +59,42 @@ If needed, run `export PATH="$HOME/.local/bin:$PATH"` in a new terminal. Keep th
 ## 💜 SIMPLE HOW TO
 
 Enter a domain without https:// to read public RDAP registration dates and status. Use --html-file for a local HTML document and --report for an optional purple report. Local source is displayed as text, not executed; the domain lookup does not verify the source document's origin. Reports never overwrite an existing file. Registration requires internet; HTML input is limited to 2 MiB.
+
+## 🔮 PURPLE VENOM // VIEWER
+
+Choose a local HTML file you already have permission to read. The terminal displays numbered source, title and description. To open the violet browser report, first generate it, then open it yourself.
+
+```bash
+domaininfo example.com --html-file "$HOME/glitchbyte-guest-domaininfo/sample.html" --report purple-venom-viewer.html
+```
+
+```bash
+firefox purple-venom-viewer.html
+```
+
+[💜 Preview the sample viewer directly on GitHub](viewer-demo.html) (illustrative HTML source; download and open locally for the rendered design).
+
+### Example terminal output
+
+```text
+MOD 02 // DOMAIN PRISM
+[PUBLIC REGISTRATION]
+  Domain: example.com
+  registration: 1995-08-14T04:00:00Z
+[LOCAL HTML VIEWER]
+  Title: Purple Venom
+  Description: Local guest demonstration
+[SOURCE / READ ONLY]
+00001 | <!doctype html>
+00002 | <html lang="en">...
+  [INFO] Local source only; scripts and external resources are not executed.
+```
+
+Illustrative shortened output. Live registration records may change. The viewer does not download a website or execute its scripts.
+
+### Simple · Medium · Extra
+
+**Simple:** recipe 04 (registration). **Medium:** recipe 07 (local source). **Extra:** recipes 11 and 20 (save and open a report). Use a new report filename each time; existing reports are preserved.
 
 ## ☣️ TWENTY GUEST RECIPES
 
