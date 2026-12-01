@@ -2,7 +2,7 @@
 
 ![Official DOMAININFO Purple Venom banner](ChatGPT%20Image%20Dec%201%2C%202026%2C%2002_25_59%20AM.png)
 
-**GLITCHBYTE PHANTOM LABS · PRIVACY PRISM · GUEST HEXCODEX · v1.1 guest edition**
+**GLITCHBYTE PHANTOM LABS · PRIVACY PRISM · GUEST HEXCODEX · v1.2 guest edition**
 
 [Phantom Labs HQ](https://github.com/Hellfire13666/glitchbyte-phantom-labs) · [Permanent archive](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/tree/main/ETERNAL-ARCHIVE-2026-11-30/snapshots/DOMAININFO)
 
@@ -16,9 +16,25 @@
 
 💜 Public registration · Local HTML reader · Violet reports
 
-## 💜 v1.1 // Signature visual build
+## 💜 v1.2 // Violet Viewer cockpit
 
 The approved Module 02 visual baseline uses the original 110-column purple-and-lime frame. Direct searches display the result frame without a duplicate banner; `domaininfo --banner` retains the standalone guest banner. The private original cockpit and Module 01 are not redistributed. The owner approved the local visual upgrade; this published synchronization has not yet been independently runtime-tested.
+
+### Guest terminal menu
+
+```text
+02 // DOMAIN PRISM
+03 // VIOLET VIEWER
+00 // EXIT
+```
+
+Run `domaininfo` and select 03 to generate an HTML report. Enter a domain and optionally a local HTML file. The report is saved in the current directory with a unique timestamp; choose yes only if you want Firefox to open it. Direct CLI example:
+
+```bash
+domaininfo example.com --module 03
+```
+
+Guest Module 01 is not included. Existing private launchers are preserved. Public v1.2 runtime verification is pending.
 
 ## 📦 EASY FOUR
 
@@ -45,13 +61,13 @@ sh install.sh
 **4. Start the tool**
 
 ```bash
-export PATH="$HOME/.local/bin:$PATH"; domaininfo example.com
+export PATH="$HOME/.local/bin:$PATH"; domaininfo
 ```
 
 ## 📋 ONE PASTE
 
 ```bash
-git clone --branch main --depth 1 https://github.com/Hellfire13666/DOMAININFO-PURPLE-VENOM.git "$HOME/glitchbyte-guest-domaininfo" && cd "$HOME/glitchbyte-guest-domaininfo" && sh install.sh && PATH="$HOME/.local/bin:$PATH" domaininfo example.com
+git clone --branch main --depth 1 https://github.com/Hellfire13666/DOMAININFO-PURPLE-VENOM.git "$HOME/glitchbyte-guest-domaininfo" && cd "$HOME/glitchbyte-guest-domaininfo" && sh install.sh && PATH="$HOME/.local/bin:$PATH" domaininfo
 ```
 
 ## ⚡ START
@@ -110,7 +126,7 @@ Illustrative shortened output. Live registration records may change. The viewer 
 domaininfo
 ```
 
-Enter example.com at the prompt.
+Select 02, enter example.com, and press Enter at the optional HTML prompt.
 
 ### 🟣 02 // COMMAND CODEX
 
