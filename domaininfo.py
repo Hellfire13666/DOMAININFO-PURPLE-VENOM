@@ -87,11 +87,11 @@ def domain_prism(domain, html_file=None, report=None, module='02'):
     if report:
         rows=''.join('<dt>'+escape(clean(k))+'</dt><dd>'+escape(clean(v))+'</dd>' for k,v in summary)
         document='<!doctype html><html lang="en"><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src \'none\'; img-src data:; style-src \'unsafe-inline\'"><title>Domain Prism</title><style>body{background:radial-gradient(ellipse at top,#39205d,#100b19 60%);color:#a8ff65;font:16px monospace;padding:2rem;max-width:1100px;margin:auto}img{width:100%;height:auto;border-radius:12px}dl{padding:24px;border:1px solid #a56bdf;background:#21132e;border-radius:12px}h1,h2,dt{color:#d29aff}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#1b1128;padding:1rem}dd{margin-bottom:1rem}</style><h1>DOMAININFO // VIOLET VIEWER</h1><dl>'+rows+'</dl><h2>Local HTML source</h2><pre>'+escape(source)+'</pre></html>'
-        art=Path(__file__).with_name('violet-orchid.webp')
+        art=Path(__file__).with_name('Neon Orchid Glitch Interface.png')
         if art.is_file():
             import base64
             picture=base64.b64encode(art.read_bytes()).decode('ascii')
-            document=document.replace('<h1>','<img alt="Purple Venom glitter orchid" src="data:image/webp;base64,'+picture+'"><h1>',1)
+            document=document.replace('<h1>','<img alt="Purple Venom glitter orchid" src="data:image/png;base64,'+picture+'"><h1>',1)
         try:
             with Path(report).open('x',encoding='utf-8') as f: f.write(document)
             note('OK','Report saved; open manually in your browser.')
