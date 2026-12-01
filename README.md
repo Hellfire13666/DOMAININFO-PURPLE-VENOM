@@ -93,7 +93,9 @@ Public registration with privacy education and optional local source viewing. No
 
 ## 🔮 PURPLE VENOM // VIEWER
 
-The report embeds the approved orchid image when `violet-orchid.webp` is present beside the Python script. The asset is optional; reports work without it. Choose a local HTML file you already have permission to read. The terminal displays numbered source, title and description. To open the violet browser report, first generate it, then open it yourself.
+![Approved Violet Viewer orchid artwork](Neon%20Orchid%20Glitch%20Interface.png)
+
+The report embeds the approved orchid image when `Neon Orchid Glitch Interface.png` is present beside the Python script. The approved artwork is included in the standalone repository; reports also work without it. Choose a local HTML file you already have permission to read. The terminal displays numbered source, title and description. To open the violet browser report, first generate it, then open it yourself.
 
 ```bash
 domaininfo example.com --html-file "$HOME/glitchbyte-guest-domaininfo/sample.html" --report purple-venom-viewer.html
